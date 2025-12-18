@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-title: var(--font-title);
+  --font-prg: var(--font-prg);
+}
+
+@layer components {
+  .tabsLink {
+    @apply border p-2 rounded-lg dark:hover:bg-gray-200 dark:hover:text-black/80 transition duration-300 text-lg hover:bg-black hover:text-white;
+  }
+
+  .detailTitle {
+    @apply font-semibold font-title md:text-lg lg:text-xl tracking-wide;
+  }
+
+  .detailPrg {
+    @apply uppercase text-gray-600 dark:text-gray-300 lg:text-lg md:text-base flex items-center;
+  }
+}

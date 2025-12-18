@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 CineVerse - Next.js Movie App
 
-## Getting Started
+![Project Demo](./public/FilmSitePrj.gif)
 
-First, run the development server:
+## 🚀 Proje Hakkında (About)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Bu proje, sinema tutkunları için geliştirilmiş modern bir web uygulamasıdır. Kullanıcılar popüler filmleri inceleyebilir, detaylarına ulaşabilir, arama yapabilir ve favori filmlerini listelemek için kayıt olabilirler.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Next.js 15 (App Router)** mimarisi kullanılarak geliştirilmiş olup, **SSR (Server Side Rendering)** avantajlarıyla yüksek performans ve SEO uyumluluğu sağlar.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Özellikler (Features)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 🎥 **Film Keşfi:** Vizyondaki, popüler ve en çok oy alan filmleri listeleme.
+- 🔍 **Gelişmiş Arama:** Anlık olarak film arama ve filtreleme.
+- 📄 **Detay Sayfası:** Film konusu, oyuncular, puanlar ve fragmanlar.
+- 🔐 **Kimlik Doğrulama:** Firebase ile güvenli Kayıt Ol (Register) ve Giriş Yap (Login) işlemleri.
+- 🌗 **Dark/Light Mod:** Kullanıcı tercihine göre tema değişimi.
+- 📱 **Responsive Tasarım:** Mobil ve masaüstü uyumlu modern arayüz (Tailwind CSS).
+- 🛡️ **Validasyon:** React Hook Form ve Yup ile güvenli form yönetimi.
 
-## Learn More
+## 🛠️ Teknolojiler (Tech Stack)
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework:** [Next.js 15](https://nextjs.org/) (App Router)
+- **Dil:** [TypeScript](https://www.typescriptlang.org/)
+- **Stil:** [Tailwind CSS](https://tailwindcss.com/)
+- **Veri Tabanı / Auth:** [Firebase](https://firebase.google.com/)
+- **Veri Kaynağı:** [TMDB API](https://www.themoviedb.org/)
+- **İkonlar:** React Icons
+- **Form Yönetimi:** React Hook Form & Yup
